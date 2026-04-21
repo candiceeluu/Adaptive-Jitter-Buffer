@@ -37,10 +37,13 @@ public:
     int getSize() {
         return size;
     }
+    bool isEmpty() {
+        return size == 0;
+    }
 };
 
 const int PORT = 8080;
 const int BUFFER_SIZE = 1024;
-const char* SERVER_IP = "127.0.0";
+const char* SERVER_IP = "127.0.0.1";
 
 #endif
